@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-spidey-red: #E23636;
+  --color-spidey-blue: #2B3A67;
+  --color-spidey-black: #121212;
+  --color-spidey-dark: #0A0A0A;
+  
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  background-color: var(--color-spidey-dark);
+  color: #FFFFFF;
+}
+
+body {
+  overflow-x: hidden;
+  background-color: var(--color-spidey-dark);
+}
+
+/* Subtle Web Pattern */
+.web-pattern {
+  background-image: 
+    radial-gradient(circle at 2px 2px, rgba(226, 54, 54, 0.05) 1px, transparent 0);
+  background-size: 40px 40px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-spidey-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-spidey-red);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ff4d4d;
+}
+
+/* Glow Effects */
+.glow-red {
+  box-shadow: 0 0 20px rgba(226, 54, 54, 0.2);
+}
+
+.glow-blue {
+  box-shadow: 0 0 20px rgba(43, 58, 103, 0.3);
+}
+
+/* Web Stretch Animation */
+@keyframes webStretch {
+  0% { transform: scaleX(1); }
+  50% { transform: scaleX(1.1); }
+  100% { transform: scaleX(1); }
+}
+
+.animate-web-stretch:hover {
+  animation: webStretch 0.3s ease-in-out;
+}
+
